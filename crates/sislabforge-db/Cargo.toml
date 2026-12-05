@@ -1,0 +1,13 @@
+[package]
+name = "sislabforge-db"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sislabforge-core = { path = "../sislabforge-core" }
+rusqlite = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+dirs = { workspace = true }

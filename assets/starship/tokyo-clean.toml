@@ -1,0 +1,65 @@
+# Adaptación propia: paleta Tokyo Night + estructura mínima inspirada en Pure.
+# https://starship.rs/presets/tokyo-night
+# https://starship.rs/presets/pure-preset
+"$schema" = 'https://starship.rs/config-schema.json'
+
+palette = 'tokyo_clean'
+add_newline = true
+format = '[╭─](muted) $os$username[·](muted) $directory$git_branch$git_status$line_break[╰─](muted) $character'
+
+[palettes.tokyo_clean]
+blue = '#7aa2f7'
+lavender = '#bb9af7'
+cyan = '#7dcfff'
+green = '#9ece6a'
+red = '#f7768e'
+muted = '#737aa2'
+
+[os]
+disabled = false
+style = 'blue'
+format = '[$symbol]($style)'
+
+[os.symbols]
+Arch = '󰣇 '
+Ubuntu = '󰕈 '
+Linux = ' '
+
+[username]
+show_always = true
+style_user = 'bold lavender'
+style_root = 'bold red'
+format = '[$user ]($style)'
+
+[directory]
+style = 'bold blue'
+format = '[$path]($style)[$read_only]($read_only_style) '
+truncation_length = 4
+truncation_symbol = '…/'
+truncate_to_repo = false
+read_only = ' 󰌾'
+
+[git_branch]
+symbol = ' '
+style = 'cyan'
+format = '[$symbol$branch]($style) '
+
+[git_status]
+style = 'lavender'
+format = '([$all_status$ahead_behind]($style) )'
+
+[line_break]
+disabled = false
+
+[character]
+success_symbol = '[❯](bold green)'
+error_symbol = '[❯](bold red)'
+vimcmd_symbol = '[❮](bold lavender)'
+
+[cmd_duration]
+disabled = true
+show_milliseconds = false
+show_notifications = false
+
+[time]
+disabled = true

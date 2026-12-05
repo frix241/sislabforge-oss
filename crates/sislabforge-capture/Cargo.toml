@@ -1,0 +1,18 @@
+[package]
+name = "sislabforge-capture"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sislabforge-core = { path = "../sislabforge-core" }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+image = { workspace = true }
+ab_glyph = { workspace = true }
+imageproc = { workspace = true }
+gif = { workspace = true }
+portable-pty = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+dirs = { workspace = true }

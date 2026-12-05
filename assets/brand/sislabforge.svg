@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">SisLabForge</title>
+  <desc id="desc">A report folded at the corner with a three-cell table, in copper and amber.</desc>
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="#242127" stroke="#5B4740" stroke-width="2"/>
+  <path d="M28 18h26l15 15v38a7 7 0 0 1-7 7H28a7 7 0 0 1-7-7V25a7 7 0 0 1 7-7Z" fill="none" stroke="#F2BE72" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M54 18v15h15M32 43h23" fill="none" stroke="#F2BE72" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M32 53h26v14H32zm0 7h26m-14-7v14" fill="none" stroke="#F48B62" stroke-linejoin="round" stroke-width="3"/>
+  <path d="m76 11 2.8 6.2L85 20l-6.2 2.8L76 29l-2.8-6.2L67 20l6.2-2.8Z" fill="#FFD59B"/>
+</svg>

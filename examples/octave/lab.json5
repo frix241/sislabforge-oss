@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "titulo": "Demostración de interpolación lineal",
+    "curso": "Ejemplo de SisLabForge",
+    "lab_numero": "DEMO",
+    "periodo": "2026",
+    "ciclo": "Demostración",
+    "fecha": "08/11/2026",
+    "hora_entrega": "",
+    "idioma": "es"
+  },
+  "portada": {
+    "integrantes": [
+      "Demostración SisLabForge"
+    ],
+    "docente": "Ejemplo local"
+  },
+  "secciones": [
+    {
+      "id": "resueltos",
+      "titulo": "SOLUCIÓN DE EJERCICIOS RESUELTOS",
+      "bloques": [
+        {
+          "tipo": "heading",
+          "texto": "Ejercicio 1. Interpolación en el punto medio",
+          "nivel": 2
+        },
+        {
+          "tipo": "texto",
+          "contenido": "Enunciado. Interpolar (0,1) y (2,5) en x=1. La solución calcula la recta que une los puntos y verifica su valor."
+        },
+        {
+          "tipo": "ecuacion",
+          "latex": "p(x)=1+\\frac{5-1}{2-0}x"
+        },
+        {
+          "tipo": "codigo",
+          "path": "src/interpolacion.m",
+          "titulo": "Cálculo y verificación"
+        },
+        {
+          "tipo": "texto",
+          "contenido": "El valor esperado es 3.0. La ejecución y sus evidencias deben generarse antes de incorporar el resultado observado."
+        }
+      ]
+    },
+    {
+      "id": "propuestos",
+      "titulo": "SOLUCIÓN DE EJERCICIOS/PROBLEMAS",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "contenido": "La guía de demostración no incluye ejercicios propuestos adicionales."
+        }
+      ]
+    },
+    {
+      "id": "cuestionario",
+      "titulo": "SOLUCIÓN DEL CUESTIONARIO",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "contenido": "En el punto medio, los pesos de las dos ordenadas son iguales a 1/2; la fórmula equivale a su promedio aritmético: (1+5)/2=3."
+        }
+      ]
+    },
+    {
+      "id": "conclusiones",
+      "titulo": "CONCLUSIONES",
+      "bloques": [
+        {
+          "tipo": "texto",
+          "contenido": "La interpolación lineal asigna pesos iguales a los extremos cuando se evalúa en el punto medio. La comprobación automática contrasta el resultado con esa propiedad."
+        }
+      ]
+    }
+  ],
+  "referencias": [],
+  "retroalimentacion": "Ejemplo mínimo para comprobar los adaptadores de ejecución y el formato de entrega.",
+  "workflow": {
+    "language": "octave",
+    "guide": "guia.md",
+    "template": null,
+    "tasks": [
+      {
+        "id": "e01",
+        "command": "octave --quiet src/interpolacion.m",
+        "cwd": ".",
+        "capture": true,
+        "timeout": 120,
+        "sources": [
+          "src/interpolacion.m"
+        ],
+        "outputs": [
+          "evidencias/datos/resultado.json"
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "id": "ejercicio-1",
+        "requirement": "Calcular el valor y comprobarlo",
+        "status": "pending",
+        "artifacts": [
+          "src/interpolacion.m"
+        ]
+      },
+      {
+        "id": "pregunta-1",
+        "requirement": "Explicar el punto medio",
+        "status": "done",
+        "artifacts": [
+          "lab.json5"
+        ]
+      }
+    ]
+  }
+}

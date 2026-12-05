@@ -1,0 +1,57 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/sislabforge-core",
+    "crates/sislabforge-capture",
+    "crates/sislabforge-generators",
+    "crates/sislabforge-db",
+    "crates/sislabforge-tui",
+]
+default-members = ["crates/sislabforge-tui"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["sislabforge"]
+license = "MIT"
+
+[workspace.dependencies]
+# TUI
+ratatui = { version = "0.29", features = ["crossterm"] }
+crossterm = "0.28"
+termion = "4"
+# Data
+kdl = "4"
+json5 = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+jsonschema = "0.18"
+# DB
+rusqlite = { version = "0.32", features = ["bundled"] }
+# Images
+image = "0.25"
+ab_glyph = "0.2"
+imageproc = "0.25"
+gif = "0.13"
+# Docx
+docx-rs = "0.4"
+# Errors / logging
+anyhow = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+# Utils
+clap = { version = "4", features = ["derive"] }
+sha2 = "0.10"
+zip = "2"
+dirs = "5"
+chrono = "0.4"
+# PTY
+portable-pty = "0.8"
+# Git
+git2 = "0.19"
+# Async
+tokio = { version = "1", features = ["full"] }
+# HTTP (plugins)
+reqwest = { version = "0.12", features = ["blocking"] }

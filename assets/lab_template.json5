@@ -1,0 +1,12 @@
+{
+  meta: {titulo: "", curso: "", lab_numero: "", periodo: "", ciclo: "", fecha: "", hora_entrega: "", idioma: "es"},
+  portada: {integrantes: [], docente: "", cui: "", grupo: ""},
+  secciones: [
+    {id: "resueltos", titulo: "SOLUCIÓN DE EJERCICIOS RESUELTOS", bloques: []},
+    {id: "propuestos", titulo: "SOLUCIÓN DE EJERCICIOS/PROBLEMAS", bloques: []},
+    {id: "cuestionario", titulo: "SOLUCIÓN DEL CUESTIONARIO", bloques: []},
+    {id: "conclusiones", titulo: "CONCLUSIONES", bloques: []}
+  ],
+  referencias: [], retroalimentacion: "",
+  workflow: {language: "generic", guide: null, template: null, tasks: [], coverage: []}
+}

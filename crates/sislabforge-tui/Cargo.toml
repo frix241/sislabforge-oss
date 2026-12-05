@@ -1,0 +1,28 @@
+[package]
+name = "sislabforge-tui"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "sislabforge"
+path = "src/main.rs"
+
+[dependencies]
+sislabforge-core = { path = "../sislabforge-core" }
+sislabforge-capture = { path = "../sislabforge-capture" }
+sislabforge-generators = { path = "../sislabforge-generators" }
+sislabforge-db = { path = "../sislabforge-db" }
+ratatui = { workspace = true }
+crossterm = { workspace = true }
+termion = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+clap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+reqwest = { workspace = true }
+sha2 = { workspace = true }
+dirs = { workspace = true }
+chrono = { workspace = true }

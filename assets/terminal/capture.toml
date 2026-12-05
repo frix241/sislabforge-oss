@@ -1,0 +1,16 @@
+# Per-window overrides: keep the user's installed Alacritty, fish and Starship.
+# No user name, hostname, prompt, shell, font family or Starship theme is substituted.
+[window]
+opacity = 1.0
+blur = false
+padding = { x = 18, y = 16 }
+dimensions = { columns = 110, lines = 34 }
+
+[font]
+size = 13.0
+
+[colors.primary]
+background = "#1e1e2e"
+foreground = "#e6edf3"
+dim_foreground = "#bac2de"
+bright_foreground = "#ffffff"

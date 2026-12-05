@@ -1,0 +1,30 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\geometry{left=1.905cm,right=1.905cm,top=1cm,bottom=0.9cm}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{booktabs}
+\definecolor{granate}{HTML}{9C4824}
+\definecolor{granateclaro}{HTML}{743419}
+\definecolor{gris}{HTML}{595959}
+\definecolor{fondo}{HTML}{F6F0F1}
+\definecolor{alternas}{HTML}{F7E9EC}
+\definecolor{bordes}{HTML}{C08A93}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\textcolor{granate}{\textbf{INFORME DE LABORATORIO}}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\titleformat{\section}{\color{granate}\Large\bfseries}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\color{granateclaro}\large\bfseries}{}{0em}{}
+\lstset{backgroundcolor=\color{fondo},basicstyle=\ttfamily\small,frame=single,rulecolor=\color{bordes},breaklines=true,columns=fullflexible}
+\begin{document}

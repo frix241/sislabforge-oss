@@ -1,0 +1,8 @@
+[book]
+title = "sislabforge"
+authors = ["sislabforge"]
+language = "es"
+src = "docs"
+
+[build]
+build-dir = "build/book"

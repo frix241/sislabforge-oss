@@ -1,0 +1,22 @@
+/* Printable student-report template shared by SisLabForge HTML outputs. */
+@page { size: A4; margin: 1cm 1.905cm 0.9cm; }
+:root { font-family: "Times New Roman", Times, serif; color: #222; font-size: 10pt; }
+body { margin: 0; line-height: 1.12; }
+.brand { text-align: center; font-weight: bold; color: #9c4824; border-bottom: .5pt solid #bfbfbf; padding: 5pt; }
+h1 { text-align: center; font-size: 16pt; margin: 8pt 0 2pt; }
+.subtitle { text-align: center; font-size: 11pt; font-weight: bold; margin: 0 0 7pt; }
+table.cover { border-collapse: collapse; width: 100%; margin: 5pt 0 8pt; }
+table.cover td, table.cover th, table.data td, table.data th { border: .5pt solid #bfbfbf; padding: 4pt 5pt; vertical-align: top; }
+table.cover td:first-child { width: 32%; font-weight: bold; }
+h2 { background: #9c4824; color: white; padding: 4pt 7pt; font-size: 10.5pt; margin: 8pt 0 4pt; }
+h3 { color: #743419; font-size: 10.5pt; margin: 6pt 0 3pt; }
+p { text-align: justify; margin: 3pt 0; }
+pre { background: #f4f4f4; border: .5pt solid #d0d0d0; padding: 5pt; white-space: pre-wrap; font: 8pt "Courier New", monospace; break-inside: avoid; }
+figure { text-align: center; margin: 5pt 0; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 19cm; object-fit: contain; }
+figcaption { font-size: 8pt; font-style: italic; color: #555; }
+table.data { border-collapse: collapse; width: 100%; break-inside: avoid; }
+table.data th { color: white; background: #9c4824; }
+.feedback { min-height: 1em; }
+.page-break { break-before: page; }
+footer { text-align: center; font-size: 8pt; margin-top: 8pt; }

@@ -1,0 +1,9 @@
+/target/
+/build/
+/archive/
+__pycache__/
+*.py[cod]
+.venv/
+.venv-mcp/
+/out/
+/reports/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SisLabForge · informes de laboratorio"
+  short_description: "Informes desde la guía con evidencias reales y DOCX/PDF"
+  default_prompt: "Usa $informes-laboratorio-generico para resolver esta guía y generar el informe completo con SisLabForge, capturas reales en Alacritty con fish y formato estudiante."
